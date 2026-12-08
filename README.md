@@ -104,7 +104,7 @@ Room / Door 던전 구조 · Damageable 전투 시스템 · GameInstance 상태 
 
 - Windows
 - Visual Studio 2022 (C++ 프로젝트 빌드용)
-- CraftEngine (수업에서 제공된 프레임워크 — 여기에 필요한 설정/의존성을 적어주세요)
+- CraftEngine
 
 ### 실행 방법
 
